@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8" /><title>Asterra Ads</title>
+<script>
+// GitHub Pages SPA fallback: send deep links to index.html with the path preserved.
+(function(){
+  var p = window.location.pathname.replace('/asterra-ads/', '').replace('/asterra-ads', '');
+  if (p.charAt(0) === '/') p = p.slice(1);
+  window.location.replace('/asterra-ads/?/' + p + window.location.hash);
+})();
+</script>
+</head>
+<body></body>
+</html>
